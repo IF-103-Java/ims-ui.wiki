@@ -1,0 +1,1 @@
+[Redirect](https://startbootstrap.com/previews/sb-admin-2/)
